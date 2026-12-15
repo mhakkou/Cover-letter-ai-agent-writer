@@ -1,0 +1,8 @@
+.env
+app/__pycache__/*
+# Personal files (CVs, job offers, generated letters)
+assets/user_cv/*
+assets/job_posts/*
+assets/cover_letters/*
+!assets/**/.gitkeep
+cover_letter.txt
